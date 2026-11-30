@@ -14,10 +14,10 @@ site_tagline_zh: 香港科技大学（广州）博士生
 site_description: >-
   Lichen Bai (白立忱) is a Ph.D. student in Artificial Intelligence at The Hong Kong University of
   Science and Technology (Guangzhou), working on generative AI, video foundation models, diffusion
-  post-training and distillation.
+  post-training and distillation, and multi-agent systems.
 site_description_zh: >-
   白立忱（Lichen Bai），香港科技大学（广州）人工智能方向博士研究生，研究兴趣包括生成式 AI、视频基础模型、
-  扩散模型后训练与蒸馏。目前关注实时流式音视频生成。
+  扩散模型后训练与蒸馏，以及多智能体系统。
 
 # --- Internal links (used by widgets) ------------------------------
 url_home: /

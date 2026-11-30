@@ -22,7 +22,11 @@ short_bio: >-
     advised by Prof. Zeke Xie. My research focuses on generative AI and video foundation models — generation quality,
     temporal consistency, controllability and efficiency — including post-training for video diffusion models,
     consistency-based distillation, sampling and inference analysis, and real-time streaming audio-video generation.
-    I am also interested in the mechanistic analysis of multimodal models.
+  </p>
+  <p>
+    More broadly, I am also interested in the mechanistic analysis of multimodal models, and in
+    multi-agent systems — how multiple agents collaborate, self-organize and give rise to emergent
+    capabilities, and how such systems can be trained and evaluated reliably.
   </p>
   <p>
     I received my M.Eng. degree from Tsinghua University (supervised by Prof. Hai-Tao Zheng) in 2025, and my
@@ -32,7 +36,11 @@ short_bio_zh: >-
   <p>
     我目前是香港科技大学（广州）人工智能方向的博士研究生，师从谢泽柯（Zeke Xie）教授。我的研究聚焦于生成式 AI 与视频基础模型，
     关注生成质量、时序一致性、可控性与效率，具体包括视频扩散模型的后训练、基于一致性的蒸馏、采样与推理分析，
-    以及实时流式音视频生成。同时我也对多模态模型的机理分析感兴趣。
+    以及实时流式音视频生成。
+  </p>
+  <p>
+    此外，我也对多模态模型的机理分析以及多智能体系统（multi-agent）感兴趣，尤其关注多个智能体如何协作、
+    自组织并涌现出新的能力，以及如何可靠地训练与评估这类系统。
   </p>
   <p>
     我于 2025 年在清华大学获得工程硕士学位（导师：郑海涛教授），于 2022 年在四川大学计算机学院获得工学学士学位。
