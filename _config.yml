@@ -1,6 +1,7 @@
 # Site settings
 baseurl: "" # the subpath of your site, e.g. /blog (empty for root domain)
 url: "https://FromA2Z.github.io"
+timezone: Asia/Shanghai
 
 title: "Lichen Bai"
 tagline: "Ph.D. Student at HKUST (Guangzhou)"

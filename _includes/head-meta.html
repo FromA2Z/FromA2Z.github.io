@@ -39,7 +39,7 @@ Locales come from the page/layout: `lang` ("en" or "zh") and `html_lang`.
 {%- endif -%}
 
 {%- assign og_image = page.image | default: "/assets/images/og.png" | absolute_url -%}
-{%- assign canonical = page.url | replace: 'index.html', '' | replace: '.html', '/' | absolute_url -%}
+{%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
 {%- if page.canonical_url -%}{%- assign canonical = page.canonical_url | absolute_url -%}{%- endif -%}
 {%- assign og_locale = 'en_US' -%}
 {%- assign og_locale_alt = 'zh_CN' -%}

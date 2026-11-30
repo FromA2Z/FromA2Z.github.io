@@ -22,10 +22,10 @@ site_description_zh: >-
 # --- Internal links (used by widgets) ------------------------------
 url_home: /
 url_home_zh: /zh/
-url_publications: /publications
-url_publications_zh: /zh/publications
-url_blog: /blog
-url_blog_zh: /zh/blog
+url_publications: /publications/
+url_publications_zh: /zh/publications/
+url_blog: /blog/
+url_blog_zh: /zh/blog/
 
 # --- Section headings ----------------------------------------------
 news: News

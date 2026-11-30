@@ -9,8 +9,8 @@ The site ships in two languages, switchable with the `EN / 中文` pill in the t
 | | English (default) | 中文 |
 |---|---|---|
 | Home | `/` — `index.html` | `/zh/` — `zh/index.html` |
-| Publications | `/publications` — `publications.html` | `/zh/publications` — `zh/publications.html` |
-| Blog | `/blog` — `blog.html` | `/zh/blog` — `zh/blog.html` |
+| Publications | `/publications/` — `publications.html` | `/zh/publications/` — `zh/publications.html` |
+| Blog | `/blog/` — `blog.html` | `/zh/blog/` — `zh/blog.html` |
 
 Every page declares its language in the front matter:
 
