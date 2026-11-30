@@ -3,12 +3,13 @@
         <div class="row my-3">
             <div class="col-6">
                 <div class="text-muted">
-                    <i>Last updated: {{ "now" | date: "%b %Y" }}</i>
+                    {%- capture _date_fmt -%}{%- include i18n/t.html obj=site.data.i18n key='date_format_month' -%}{%- endcapture -%}
+                    <i>{% include i18n/t.html obj=site.data.i18n key='last_updated' %}: {{ "now" | date: _date_fmt }}</i>
                 </div>
             </div>
             <div class="col-6">
                 <div class="text-right text-muted">
-                    {{ site.data.display.footer_text }}
+                    {% include i18n/t.html obj=site.data.display key='footer_text' %}
                 </div>
             </div>
         </div>

@@ -1,0 +1,29 @@
+---
+layout: default
+lang: zh
+nav_key: home
+title: 首页
+is_home: true
+permalink: /zh/
+alt_url: /
+description: >-
+  白立忱（Lichen Bai），香港科技大学（广州）人工智能方向博士研究生，研究兴趣包括生成式 AI、视频基础模型、
+  扩散模型后训练与蒸馏。
+---
+{% include widgets/profile_card.html %}
+
+{% if site.data.display.homepage.show_experience %}
+    {% include widgets/experience_card.html %}
+{% endif %}
+
+{% if site.data.display.homepage.show_news %}
+    {% assign count_news = site.news | size %}
+    {% if count_news > 0 %}
+        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
+    {% endif %}
+{% endif %}
+
+{% if site.data.display.homepage.show_selected_publications %}
+    {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
+    {% include widgets/publication_card.html publications=pubs %}
+{% endif %}

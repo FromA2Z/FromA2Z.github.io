@@ -9,7 +9,17 @@ description: >-
   Lichen Bai (白立忱) is a Ph.D. student in Artificial Intelligence at The Hong Kong University of
   Science and Technology (Guangzhou), working on generative AI, video foundation models, diffusion
   post-training and distillation.
+
+# Site languages. English lives at "/", Chinese at "/zh/".
+# Per-page strings are in _data/i18n.yml (see "_zh" suffixed keys).
 lang: en
+languages:
+  - code: en
+    label: EN
+    html_lang: en
+  - code: zh
+    label: 中文
+    html_lang: zh-CN
 
 # Build settings
 markdown: kramdown

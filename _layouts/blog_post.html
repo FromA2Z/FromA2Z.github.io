@@ -1,5 +1,8 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign html_lang = 'en' -%}
+{%- if lang == 'zh' -%}{%- assign html_lang = 'zh-CN' -%}{%- endif -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ html_lang }}">
 <!-- Template: https://github.com/luost26/academic-homepage -->
 <head>
     <meta charset="utf-8">
@@ -20,16 +23,18 @@
     <link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}">
 </head>
 <body class="bg-light d-flex flex-column min-vh-100" {{ page.body_attr }}>
-    {% include navbar.html active_page="Blog" %}
+    {% include navbar.html nav_key="blog" %}
 
     <main class="flex-grow-1 flex-shrink-0">
         <div class="blog-layout-wrapper">
             <div class="blog-main">
                 <article class="bg-white shadow-sm rounded-xl p-4 mb-4">
                     <header class="mb-4">
-                        <h1 class="display-4 mb-3">{{ page.title }}</h1>
+                        <h1 class="display-4 mb-3">{% include i18n/t.html obj=page key='title' %}</h1>
                         <div class="text-muted mb-3">
-                            <i class="fas fa-calendar-alt"></i> {{ page.date | date: "%B %d, %Y" }}
+                            <i class="fas fa-calendar-alt"></i>
+                            {%- capture date_fmt -%}{%- include i18n/t.html obj=site.data.i18n key='date_format' -%}{%- endcapture -%}
+                            {{ page.date | date: date_fmt }}
                             {% if page.tags %}
                                 <span class="ml-3">
                                     <i class="fas fa-tags"></i>
@@ -48,7 +53,7 @@
             </div>
             <div class="blog-toc-sidebar">
                 <nav id="blog-toc" class="blog-toc-nav">
-                    <div class="blog-toc-title">Table of Contents</div>
+                    <div class="blog-toc-title">{% include i18n/t.html obj=site.data.i18n key='table_of_contents' %}</div>
                     <ul class="blog-toc-list"></ul>
                 </nav>
             </div>

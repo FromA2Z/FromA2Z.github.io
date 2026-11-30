@@ -1,10 +1,15 @@
 primary_name: "Lichen Bai"
+primary_name_zh: "白立忱"
 secondary_name: "白立忱"
+secondary_name_zh: "Lichen Bai"
 navbar_name: "Lichen Bai"
+navbar_name_zh: "白立忱"
 
 positions:
 - name: Ph.D. Student
+  name_zh: 博士研究生
 - name: The Hong Kong University of Science and Technology (Guangzhou)
+  name_zh: 香港科技大学（广州）
 
 email: "lbai292@connect.hkust-gz.edu.cn"
 gscholar: KFYbvHoAAAAJ  # Google Scholar ID
@@ -20,8 +25,17 @@ short_bio: >-
     I am also interested in the mechanistic analysis of multimodal models.
   </p>
   <p>
-    I received my M.Eng. degree from Tsinghua Shenzhen International Graduate School, Tsinghua University (supervised by
-    Prof. Hai-Tao Zheng) in 2025, and my B.Eng. degree from the College of Computer Science, Sichuan University in 2022.
+    I received my M.Eng. degree from Tsinghua University (supervised by Prof. Hai-Tao Zheng) in 2025, and my
+    B.Eng. degree from the College of Computer Science, Sichuan University in 2022.
+  </p>
+short_bio_zh: >-
+  <p>
+    我目前是香港科技大学（广州）人工智能方向的博士研究生，师从谢泽柯（Zeke Xie）教授。我的研究聚焦于生成式 AI 与视频基础模型，
+    关注生成质量、时序一致性、可控性与效率，具体包括视频扩散模型的后训练、基于一致性的蒸馏、采样与推理分析，
+    以及实时流式音视频生成。同时我也对多模态模型的机理分析感兴趣。
+  </p>
+  <p>
+    我于 2025 年在清华大学获得工程硕士学位（导师：郑海涛教授），于 2022 年在四川大学计算机学院获得工学学士学位。
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -30,39 +44,66 @@ portrait_caption: >-
 
 education:
 - name: The Hong Kong University of Science and Technology (Guangzhou)
+  name_zh: 香港科技大学（广州）
   position: Ph.D. in Artificial Intelligence
+  position_zh: 人工智能 博士
   date: Sep. 2025 - present
-- name: Tsinghua Shenzhen International Graduate School
+  date_zh: 2025年9月 - 至今
+- name: Tsinghua University
+  name_zh: 清华大学
   position: M.Eng.
+  position_zh: 工程硕士
   date: Sep. 2022 - Jun. 2025
+  date_zh: 2022年9月 - 2025年6月
 - name: Sichuan University
+  name_zh: 四川大学
   position: B.Eng. in Computer Science
+  position_zh: 计算机科学与技术 学士
   date: Sep. 2017 - Jun. 2022
+  date_zh: 2017年9月 - 2022年6月
 
 experience:
 - name: Tencent IEG (Qingyun Program)
+  name_zh: 腾讯 IEG（青云计划）
   position: Research Intern
+  position_zh: 研究实习生
   date: Sep. 2026 - present
+  date_zh: 2026年9月 - 至今
 - name: Catnip AI (Shanghai)
+  name_zh: Catnip AI（上海）
   position: Algorithm Intern
+  position_zh: 算法实习生
   date: May 2026 - Sep 2026
+  date_zh: 2026年5月 - 2026年9月
 - name: Kling Video, Kuaishou Technology
+  name_zh: 快手 可灵视频
   position: Research Intern
+  position_zh: 研究实习生
   date: Mar. 2026 - May 2026
+  date_zh: 2026年3月 - 2026年5月
 - name: Fuguang AI
+  name_zh: 浮光 AI
   position: Co-founder / Algorithm Engineer
+  position_zh: 联合创始人 / 算法工程师
   date: Jun. 2024 - Feb. 2026
+  date_zh: 2024年6月 - 2026年2月
 
 academic_service:
 - name: Reviewer for ICML, NeurIPS, ICLR, ICME, ICASSP, AAAI, etc.
+  name_zh: 担任 ICML、NeurIPS、ICLR、ICME、ICASSP、AAAI 等会议审稿人
 - name: ICML 2026 Silver Reviewer
+  name_zh: ICML 2026 银牌审稿人
 
 awards:
 - name: AI Thrust Rising Star Award, HKUST(GZ)
+  name_zh: 香港科技大学（广州）人工智能学域新星奖
   date: 2026
 - name: Outstanding Master's Thesis Award, Tsinghua University
+  name_zh: 清华大学优秀硕士学位论文
   date: 2025
 - name: Outstanding Professional Practice Award, Tsinghua University
+  name_zh: 清华大学优秀专业实践奖
   date: 2025
 - name: Computer Science Star Award, Sichuan University
+  name_zh: 四川大学计算机之星
   date: 2022

@@ -1,15 +1,29 @@
+{%- assign lang = page.lang | default: 'en' -%}
 <nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        <div class="d-flex align-items-center mr-auto">
+            <div class="lang-switch" role="group" aria-label="{% include i18n/t.html obj=site.data.i18n key='switch_language' %}">
+                {%- if lang == 'zh' -%}
+                <a class="lang-link" href="{{ page.alt_url | default: '/' | relative_url }}" hreflang="en" lang="en" title="{% include i18n/t.html obj=site.data.i18n key='switch_language' %}">EN</a>
+                <span class="lang-current" aria-current="true" lang="zh-CN">中文</span>
+                {%- else -%}
+                <span class="lang-current" aria-current="true" lang="en">EN</span>
+                <a class="lang-link" href="{{ page.alt_url | default: '/zh/' | relative_url }}" hreflang="zh-CN" lang="zh-CN" title="{% include i18n/t.html obj=site.data.i18n key='switch_language' %}">中文</a>
+                {%- endif -%}
+            </div>
+            <a class="navbar-brand" href="{% include i18n/t.html obj=site.data.i18n key='url_home' %}"><strong>{% include i18n/t.html obj=site.data.profile key='navbar_name' %}</strong></a>
+        </div>
         <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fas fa-map"></i> Menu
+            <i class="fas fa-map"></i> {% include i18n/t.html obj=site.data.i18n key='menu' %}
         </button>
 
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto">
                 {% for item in site.data.navigation.pages %}
-                <li class="nav-item {% if item.name == page.navbar_title or include.active_page == item.name %}active{% endif %}">
-                    <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.name }}</a>
+                {%- assign item_url = item.url -%}
+                {%- if lang == 'zh' -%}{%- assign item_url = item.url_zh | default: item.url -%}{%- endif -%}
+                <li class="nav-item {% if item.key == page.nav_key or item.key == include.nav_key %}active{% endif %}">
+                    <a class="nav-link" href="{{ item_url | relative_url }}">{% include i18n/t.html obj=item key='name' %}</a>
                 </li>
                 {% endfor %}
             </ul>

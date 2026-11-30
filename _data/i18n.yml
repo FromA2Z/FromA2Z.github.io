@@ -1,0 +1,82 @@
+# =========================================================
+# UI strings (English default + Chinese "_zh" overrides)
+# ---------------------------------------------------------
+# Every value has a "_zh" sibling. Read them in templates with:
+#   {% include i18n/t.html obj=site.data.i18n key='news' %}
+# which falls back to the English key when the "_zh" one is missing.
+# =========================================================
+
+# --- Site identity -------------------------------------------------
+site_title: Lichen Bai
+site_title_zh: 白立忱
+site_tagline: Ph.D. Student at HKUST (Guangzhou)
+site_tagline_zh: 香港科技大学（广州）博士生
+site_description: >-
+  Lichen Bai (白立忱) is a Ph.D. student in Artificial Intelligence at The Hong Kong University of
+  Science and Technology (Guangzhou), working on generative AI, video foundation models, diffusion
+  post-training and distillation.
+site_description_zh: >-
+  白立忱（Lichen Bai），香港科技大学（广州）人工智能方向博士研究生，研究兴趣包括生成式 AI、视频基础模型、
+  扩散模型后训练与蒸馏。目前关注实时流式音视频生成。
+
+# --- Internal links (used by widgets) ------------------------------
+url_home: /
+url_home_zh: /zh/
+url_publications: /publications
+url_publications_zh: /zh/publications
+url_blog: /blog
+url_blog_zh: /zh/blog
+
+# --- Section headings ----------------------------------------------
+news: News
+news_zh: 新闻动态
+education: Education
+education_zh: 教育经历
+academic_service: Academic Service
+academic_service_zh: 学术服务
+honors_awards: Honors &amp; Awards
+honors_awards_zh: 荣誉与奖励
+experience: Experience
+experience_zh: 工作与实习经历
+selected_publications: Selected Publications
+selected_publications_zh: 代表性论文
+about_me: About Me
+about_me_zh: 关于我
+
+# --- UI labels -----------------------------------------------------
+all_publications: All publications
+all_publications_zh: 全部论文
+view_all: '(view all <i class="fas fa-angle-double-right"></i>)'
+view_all_zh: '（查看全部 <i class="fas fa-angle-double-right"></i>）'
+read_more: Read more
+read_more_zh: 阅读全文
+curriculum_vitae: Curriculum Vitae
+curriculum_vitae_zh: 个人简历
+table_of_contents: Table of Contents
+table_of_contents_zh: 目录
+last_updated: Last updated
+last_updated_zh: 最后更新
+copy: Copy
+copy_zh: 复制
+copied: Copied!
+copied_zh: 已复制
+equal_contribution: '<i>equal contribution</i>'
+equal_contribution_zh: '<i>共同第一作者</i>'
+corresponding_author: '<i>corresponding author</i>'
+corresponding_author_zh: '<i>通讯作者</i>'
+date_format: '%B %d, %Y'
+date_format_zh: '%Y年%-m月%-d日'
+date_format_short: '%b %d'
+date_format_short_zh: '%-m月%-d日'
+date_format_month: '%b %Y'
+date_format_month_zh: '%Y年%-m月'
+
+menu: Menu
+menu_zh: 菜单
+
+# --- Language switcher ---------------------------------------------
+# These two are language-neutral labels (not localized strings).
+label_en: EN
+label_zh: 中文
+switch_language: Switch language
+switch_language_zh: 切换语言

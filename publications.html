@@ -1,7 +1,10 @@
 ---
 layout: default
-title : Publications
+title: Publications
 navbar_title: Publications
+nav_key: publications
+lang: en
+alt_url: /zh/publications/
 description: >-
   Peer-reviewed publications and preprints by Lichen Bai on diffusion models, distillation,
   video generation and multimodal representation learning.
@@ -12,7 +15,7 @@ body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
-<h1 class="pt-4 pb-1">{{ page.title }}</h1>
+<h1 class="pt-4 pb-1">{% include i18n/t.html obj=page key='title' %}</h1>
 
 {% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
 

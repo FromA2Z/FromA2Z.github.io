@@ -1,12 +1,15 @@
 ---
 layout: default
-title : Home
+title: Home
 navbar_title: Home
+nav_key: home
+lang: en
 is_home: true
 description: >-
   Lichen Bai (白立忱) is a Ph.D. student in Artificial Intelligence at The Hong Kong University of
   Science and Technology (Guangzhou). His research focuses on generative AI and video foundation
   models, including diffusion post-training, distillation and real-time audio-visual generation.
+alt_url: /zh/
 redirect_from:
   - /about/
   - /about
@@ -28,5 +31,5 @@ redirect_from:
 
 {% if site.data.display.homepage.show_selected_publications %}
     {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-    {% include widgets/publication_card.html publications=pubs title='<i class="fas fa-star"></i> Selected Publications' %}
+    {% include widgets/publication_card.html publications=pubs %}
 {% endif %}

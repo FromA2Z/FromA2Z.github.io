@@ -63,7 +63,7 @@ $(function () {
         var text = pre.textContent.trim();
         var original = btn.textContent;
         var done = function () {
-            btn.textContent = 'Copied!';
+            btn.textContent = btn.getAttribute('data-copied-label') || 'Copied!';
             btn.classList.add('copied');
             setTimeout(function () {
                 btn.textContent = original;

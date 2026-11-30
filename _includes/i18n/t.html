@@ -1,0 +1,21 @@
+{%- comment -%}
+-------------------------------------------------------------
+ Bilingual value lookup.
+
+   {% include i18n/t.html obj=site.data.i18n key='news' %}
+   {% include i18n/t.html obj=item key='title' %}
+
+ Renders obj[key] for the current page language. Pages with
+ `lang: zh` read the "<key>_zh" variant and fall back to the
+ English "<key>" when the Chinese variant is missing.
+-------------------------------------------------------------
+{%- endcomment -%}
+{%- assign _lang = include.lang | default: page.lang | default: 'en' -%}
+{%- assign _suffix = '' -%}
+{%- if _lang == 'zh' -%}{%- assign _suffix = '_zh' -%}{%- endif -%}
+{%- assign _key = include.key | append: _suffix -%}
+{%- assign _value = include.obj[_key] -%}
+{%- if _value == nil or _value == '' -%}
+{%- assign _value = include.obj[include.key] -%}
+{%- endif -%}
+{{- _value -}}

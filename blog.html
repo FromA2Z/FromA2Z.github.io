@@ -1,14 +1,19 @@
 ---
 layout: default
-title : Blog
+title: Blog
 navbar_title: Blog
+nav_key: blog
+lang: en
+alt_url: /zh/blog/
 description: >-
   Notes, reading reflections and research notes by Lichen Bai.
 body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
-<h1 class="pt-4 pb-1">{{ page.title }}</h1>
+{%- assign lang = page.lang | default: 'en' -%}
+
+<h1 class="pt-4 pb-1">{% include i18n/t.html obj=page key='title' %}</h1>
 
 {% assign blogs_by_year = site.posts | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
 

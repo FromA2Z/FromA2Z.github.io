@@ -131,6 +131,59 @@ button:focus-visible {
     border-color: var(--line-strong);
 }
 
+/* Language switcher, pinned to the top-left of the navbar */
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    margin-right: 0.55rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 0.62rem;
+    background: var(--surface);
+    overflow: hidden;
+    vertical-align: middle;
+}
+
+.lang-switch .lang-current,
+.lang-switch .lang-link {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    padding: 0.42rem 0.55rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+.lang-switch .lang-current {
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-violet));
+}
+
+.lang-switch .lang-link {
+    color: var(--muted);
+}
+
+.lang-switch .lang-link:hover,
+.lang-switch .lang-link:focus {
+    color: var(--accent-strong);
+    background-color: var(--accent-soft);
+    text-decoration: none;
+}
+
+@media (max-width: 575.98px) {
+    .lang-switch .lang-current,
+    .lang-switch .lang-link {
+        font-size: 0.72rem;
+        padding: 0.36rem 0.46rem;
+    }
+    .navbar .navbar-brand {
+        font-size: 1rem;
+    }
+}
+
 /* =========================================================
    Cards
    ========================================================= */

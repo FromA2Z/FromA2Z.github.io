@@ -1,7 +1,18 @@
+# Navigation bar.
+# "url" is used by the English site, "url_zh" by the Chinese site.
 pages:
-- name: Home
+- key: home
+  name: Home
+  name_zh: 首页
   url: /
-- name: Publications
+  url_zh: /zh/
+- key: publications
+  name: Publications
+  name_zh: 论文
   url: /publications
-- name: Blog
+  url_zh: /zh/publications
+- key: blog
+  name: Blog
+  name_zh: 博客
   url: /blog
+  url_zh: /zh/blog

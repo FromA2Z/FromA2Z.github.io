@@ -1,5 +1,8 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign html_lang = 'en' -%}
+{%- if lang == 'zh' -%}{%- assign html_lang = 'zh-CN' -%}{%- endif -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ html_lang }}">
 <!-- Template: https://github.com/luost26/academic-homepage -->
 <head>
     <meta charset="utf-8">

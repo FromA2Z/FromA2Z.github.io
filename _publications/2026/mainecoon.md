@@ -3,8 +3,11 @@ title: 'MaineCoon: Pursuing A Real-Time Audio-Visual Social World Model'
 date: 2026-06-15 00:00:00 +0800
 selected: true
 pub: Tech Report
+pub_zh: 技术报告
 pub_date: '2026'
 abstract: A real-time audio-visual social world model pursuing interactive streaming generation, enabling immersive, low-latency audio-video interaction.
+abstract_zh: >-
+  一个实时音视频社交世界模型，追求交互式流式生成，实现沉浸式、低延迟的音视频交互。
 authors:
 - Lichen Bai
 - Tianhao Zhang
@@ -25,6 +28,10 @@ authors:
 - Zeke Xie
 links:
   Project: https://mainecoon.tech/
+  arXiv: https://arxiv.org/abs/2606.17800
+  GitHub: https://github.com/FromA2Z/MaineCoon
+links_zh:
+  项目: https://mainecoon.tech/
   arXiv: https://arxiv.org/abs/2606.17800
   GitHub: https://github.com/FromA2Z/MaineCoon
 arxiv: '2606.17800'
