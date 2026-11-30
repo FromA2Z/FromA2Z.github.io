@@ -1,6 +1,7 @@
 ---
 title: 'Not All Noises Are Created Equally: Diffusion Noise Selection and Optimization'
 date: 2026-07-01 00:00:00 +0800
+selected: true
 pub: IEEE International Conference on Multimedia and Expo (ICME)
 pub_zh: IEEE 国际多媒体与博览会（ICME）
 pub_date: '2026'

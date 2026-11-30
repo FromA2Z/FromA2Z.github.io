@@ -1,6 +1,7 @@
 ---
 title: 'Multiphysics Bench: Benchmarking and Investigating Scientific Machine Learning for Multiphysics PDEs'
 date: 2025-05-23 00:00:00 +0800
+selected: true
 pub: arXiv preprint
 pub_zh: arXiv 预印本
 pub_date: '2025'
